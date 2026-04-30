@@ -73,7 +73,34 @@ section h3 {
 .activity-card p {
   margin-bottom: 8px;
 }
+.participants-section {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e0e0e0;
+}
 
+.participants-section strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.participants-list {
+  list-style: disc inside;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: #555;
+}
+
+.participants-list li {
+  margin-bottom: 6px;
+}
+
+.no-participants {
+  margin-top: 8px;
+  color: #777;
+  font-style: italic;
+}
 .form-group {
   margin-bottom: 15px;
 }
